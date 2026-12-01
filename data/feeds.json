@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-01T00:14:30.523854+00:00",
+ "fetchedAt": "2026-12-01T16:27:04.267292+00:00",
  "feeds": {
   "rss-google-research": {
    "sourceName": "Google Research",
@@ -162,6 +162,12 @@
    "originUrl": "https://mistral.ai/rss.xml",
    "items": [
     {
+     "title": "Voxtral Transcribe 3: Under the hood.",
+     "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+     "publishedAt": "2026-12-01T12:00:23+00:00",
+     "author": null
+    },
+    {
      "title": "Introducing Mistral Multimodal Embed",
      "url": "https://mistral.ai/news/mistral-multimodal-embed/",
      "publishedAt": "2026-11-30T12:00:18+00:00",
@@ -303,12 +309,6 @@
      "title": "Introducing Search Toolkit",
      "url": "https://mistral.ai/news/search-toolkit/",
      "publishedAt": "2026-05-28T11:42:21+00:00",
-     "author": null
-    },
-    {
-     "title": "Introducing physics AI at Mistral: the foundation for engineering acceleration.",
-     "url": "https://mistral.ai/news/introducing-physics-ai-at-mistral/",
-     "publishedAt": "2026-05-27T12:00:55+00:00",
      "author": null
     }
    ]
