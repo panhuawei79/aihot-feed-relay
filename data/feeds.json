@@ -1,10 +1,16 @@
 {
- "fetchedAt": "2026-12-04T09:06:04.851733+00:00",
+ "fetchedAt": "2026-12-04T18:14:55.299911+00:00",
  "feeds": {
   "rss-google-research": {
    "sourceName": "Google Research",
    "originUrl": "https://research.google/blog/rss/",
    "items": [
+    {
+     "title": "Commitment tuning: Training reasoning models without annotated rationales",
+     "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+     "publishedAt": "2026-12-04T16:05:12+00:00",
+     "author": null
+    },
     {
      "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
@@ -147,12 +153,6 @@
      "title": "Automating coherent long-form video generation",
      "url": "https://research.google/blog/coherent-long-form-video-generation/",
      "publishedAt": "2026-09-24T19:40:00+00:00",
-     "author": null
-    },
-    {
-     "title": "MilleMiglia: A realistic instance generator for middle-mile logistics",
-     "url": "https://research.google/blog/millemiglia-a-realistic-instance-generator-for-middle-mile-logistics/",
-     "publishedAt": "2026-09-18T17:46:09+00:00",
      "author": null
     }
    ]
