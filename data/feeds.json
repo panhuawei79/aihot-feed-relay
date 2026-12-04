@@ -1,10 +1,16 @@
 {
- "fetchedAt": "2026-12-03T16:46:00.538994+00:00",
+ "fetchedAt": "2026-12-04T09:06:04.851733+00:00",
  "feeds": {
   "rss-google-research": {
    "sourceName": "Google Research",
    "originUrl": "https://research.google/blog/rss/",
    "items": [
+    {
+     "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+     "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+     "publishedAt": "2026-12-03T17:11:00+00:00",
+     "author": null
+    },
     {
      "title": "Bringing climate risk into focus with GenFocal",
      "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
@@ -147,12 +153,6 @@
      "title": "MilleMiglia: A realistic instance generator for middle-mile logistics",
      "url": "https://research.google/blog/millemiglia-a-realistic-instance-generator-for-middle-mile-logistics/",
      "publishedAt": "2026-09-18T17:46:09+00:00",
-     "author": null
-    },
-    {
-     "title": "The future of practice: Enabling teachers to create learning interactives with generative UI",
-     "url": "https://research.google/blog/the-future-of-practice-enabling-teachers-to-create-learning-interactives-with-generative-ui/",
-     "publishedAt": "2026-09-17T20:45:00+00:00",
      "author": null
     }
    ]
