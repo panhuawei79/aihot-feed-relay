@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-09T04:14:17.661653+00:00",
+ "fetchedAt": "2026-12-09T18:14:32.710058+00:00",
  "feeds": {
   "rss-google-research": {
    "sourceName": "Google Research",
@@ -14,7 +14,7 @@
     {
      "title": "Commitment tuning: Training reasoning models without annotated rationales",
      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
-     "publishedAt": "2026-12-04T16:05:12+00:00",
+     "publishedAt": "2026-12-04T16:05:00+00:00",
      "author": null
     },
     {
