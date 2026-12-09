@@ -1,10 +1,16 @@
 {
- "fetchedAt": "2026-12-08T19:18:40.802884+00:00",
+ "fetchedAt": "2026-12-09T04:14:17.661653+00:00",
  "feeds": {
   "rss-google-research": {
    "sourceName": "Google Research",
    "originUrl": "https://research.google/blog/rss/",
    "items": [
+    {
+     "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
+     "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+     "publishedAt": "2026-12-08T22:34:04+00:00",
+     "author": null
+    },
     {
      "title": "Commitment tuning: Training reasoning models without annotated rationales",
      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
@@ -147,12 +153,6 @@
      "title": "How Diffusion Controller unifies and simplifies AI image generation",
      "url": "https://research.google/blog/how-diffusion-controller-unifies-and-simplifies-ai-image-generation/",
      "publishedAt": "2026-09-29T18:38:27+00:00",
-     "author": null
-    },
-    {
-     "title": "Automating coherent long-form video generation",
-     "url": "https://research.google/blog/coherent-long-form-video-generation/",
-     "publishedAt": "2026-09-24T19:40:00+00:00",
      "author": null
     }
    ]
