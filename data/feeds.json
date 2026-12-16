@@ -1,10 +1,16 @@
 {
- "fetchedAt": "2026-12-15T16:55:29.116586+00:00",
+ "fetchedAt": "2026-12-16T07:51:55.488707+00:00",
  "feeds": {
   "rss-google-research": {
    "sourceName": "Google Research",
    "originUrl": "https://research.google/blog/rss/",
    "items": [
+    {
+     "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+     "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+     "publishedAt": "2026-12-15T20:59:02+00:00",
+     "author": null
+    },
     {
      "title": "10 years: From a landmark paper to one million AI eye screenings",
      "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
@@ -147,12 +153,6 @@
      "title": "Open and Emergent Problems in Agentic Privacy and Security: A Contextual Angle",
      "url": "https://research.google/blog/open-and-emergent-problems-in-agentic-privacy-and-security-a-contextual-angle/",
      "publishedAt": "2026-10-05T21:08:00+00:00",
-     "author": null
-    },
-    {
-     "title": "Toward provably private learning from federated data",
-     "url": "https://research.google/blog/toward-provably-private-learning-from-federated-data/",
-     "publishedAt": "2026-10-02T14:57:41+00:00",
      "author": null
     }
    ]
