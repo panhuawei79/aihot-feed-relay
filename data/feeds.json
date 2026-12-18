@@ -1,10 +1,22 @@
 {
- "fetchedAt": "2026-12-18T19:28:50.658132+00:00",
+ "fetchedAt": "2026-12-18T23:00:08.875100+00:00",
  "feeds": {
   "rss-google-research": {
    "sourceName": "Google Research",
    "originUrl": "https://research.google/blog/rss/",
    "items": [
+    {
+     "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+     "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+     "publishedAt": "2026-12-18T22:05:00+00:00",
+     "author": null
+    },
+    {
+     "title": "Mathematical proof discovery with Gemini",
+     "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+     "publishedAt": "2026-12-18T19:40:00+00:00",
+     "author": null
+    },
     {
      "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
@@ -141,18 +153,6 @@
      "title": "Analyzing technical documents with Deep Review",
      "url": "https://research.google/blog/analyzing-technical-documents-with-deep-review/",
      "publishedAt": "2026-10-14T16:14:00+00:00",
-     "author": null
-    },
-    {
-     "title": "Research@ 2026: 10 ways we're amplifying human ingenuity",
-     "url": "https://research.google/blog/research-2026-10-ways-were-amplifying-human-ingenuity/",
-     "publishedAt": "2026-10-14T16:14:00+00:00",
-     "author": null
-    },
-    {
-     "title": "Does better work always mean better workers?",
-     "url": "https://research.google/blog/does-better-work-always-mean-better-workers/",
-     "publishedAt": "2026-10-07T20:19:57+00:00",
      "author": null
     }
    ]
