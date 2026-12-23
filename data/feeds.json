@@ -1,10 +1,16 @@
 {
- "fetchedAt": "2026-12-23T09:34:40.951985+00:00",
+ "fetchedAt": "2026-12-23T17:00:42.898107+00:00",
  "feeds": {
   "rss-google-research": {
    "sourceName": "Google Research",
    "originUrl": "https://research.google/blog/rss/",
    "items": [
+    {
+     "title": "Transforming raw NMR spectra into precise molecular structures",
+     "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+     "publishedAt": "2026-12-23T15:21:10+00:00",
+     "author": null
+    },
     {
      "title": "Embedding-free topic discovery in Google Shopping",
      "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
@@ -147,12 +153,6 @@
      "title": "Grounding AI agents in biological reality: Building blocks for autonomous wet labs",
      "url": "https://research.google/blog/grounding-ai-agents-in-biological-reality-building-blocks-for-autonomous-wet-labs/",
      "publishedAt": "2026-10-16T18:11:00+00:00",
-     "author": null
-    },
-    {
-     "title": "Putting Earth AI to work: Geospatial agents for our planet's biggest challenges",
-     "url": "https://research.google/blog/putting-earth-ai-to-work-geospatial-agents-for-our-planets-biggest-challenges/",
-     "publishedAt": "2026-10-14T16:14:00+00:00",
      "author": null
     }
    ]
