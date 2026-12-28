@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-28T01:28:16.793628+00:00",
+ "fetchedAt": "2026-12-28T08:43:47.779183+00:00",
  "feeds": {
   "rss-google-research": {
    "sourceName": "Google Research",
@@ -8,7 +8,7 @@
     {
      "title": "Transforming raw NMR spectra into precise molecular structures",
      "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
-     "publishedAt": "2026-12-23T15:21:10+00:00",
+     "publishedAt": "2026-12-23T15:21:00+00:00",
      "author": null
     },
     {
